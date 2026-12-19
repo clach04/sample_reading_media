@@ -1,5 +1,6 @@
-/* From pandoc 3.9.0.2, output from: pandoc --print-default-data-file epub.css */
-/* this might not be what you want for HTML output, so using YAML front matter css: may be a bad idea */
+/* MODIFIED from pandoc 3.9.0.2, output from: pandoc --print-default-data-file epub.css */
+/* this might not be what you want for HTML output, so using YAML front matter `css: thisfile.css` may be a bad idea */
+/* Basically default pandoc epub CSS + kbd (for non-nested use case) */
 
 /* This defines styles and classes used in the book */
 @page {
@@ -217,4 +218,15 @@ q {
     overflow: visible !important;
     white-space: pre-wrap !important;
   }
+}
+
+/* kbd keys as keycaps */
+/* not suitable for nested keys / kbd */
+
+kbd {
+  font-family: monospace !important;
+  font-size: 0.9em;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0.1em 0.35em;
 }

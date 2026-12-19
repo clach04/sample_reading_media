@@ -68,6 +68,7 @@ pandoc -s -o test_book_epub.epub --metadata title=test_book_epub test_book.md
 pandoc -s -o test_book_pandoc_tocauto.epub test_book_pandoc.md
 pandoc -s -o test_book_pandoc_toc2.epub test_book_pandoc.md --toc --toc-depth=2
 pandoc -s -o test_book_pandoc_toc3.epub test_book_pandoc.md --toc --toc-depth=3
+pandoc -s -o test_book_pandoc_css.epub test_book_pandoc_css.md --toc --toc-depth=3  # NOTE / TODO add to README and also this is the only epub generation, review other format output (e.g. html and html5)
 pandoc -s -o test_book_epub_more_detail.epub source_test_book_fb2.fb2
 
 #pandoc -s -o test_book.mobi test_book.md  # generates html!?
