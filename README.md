@@ -128,6 +128,7 @@ Sample Windows build with 7-zip and MSYS2
 ### ebooks
 
   * https://github.com/koreader/test-data
+  * https://github.com/veripublica/epub-test-books
   * ebook (epub, mobi and azw3 formats) https://github.com/regueiro/spring-reference-ebook
   * https://github.com/DistriNet/evil-epubs
   * https://github.com/jorisschellekens/borb-pdf-corpus
